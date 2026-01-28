@@ -1,0 +1,2 @@
+Uso de IA: He utilizado la IA para generar el código, estructurar el documento con claridad y redactar las explicaciones de forma precisa y concisa.
+Decisión propia: He decidido la organización del documento, el nivel de detalle en cada sección y la forma de explicar las responsabilidades y protecciones del sistema, asegurando que el contenido sea claro y comprensible.
